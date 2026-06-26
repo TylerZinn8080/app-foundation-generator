@@ -11,6 +11,19 @@ that a coding agent can execute to build the app.
 
 ---
 
+## TL;DR
+
+**Install [Claude Code](https://claude.com/claude-code), run the curl command
+below, open Claude Code, paste the STEP 0 block, and give it your Apify token
+when it asks.** (No Apify token? It still works — it just uses web search and
+labels the competitor benchmark as "assumed.")
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/TylerZinn8080/app-foundation-generator/main/app-foundation-generator.md -o app-foundation-generator.md
+```
+
+---
+
 ## Quick start
 
 ```bash
