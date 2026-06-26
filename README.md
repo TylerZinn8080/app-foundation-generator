@@ -47,6 +47,38 @@ The generator works in five phases:
 
 ---
 
+## Setup for friends (first time, ~5 minutes)
+
+You only need **Claude Code** installed. Everything else the bootstrap handles.
+
+1. **Get the generator:**
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/TylerZinn8080/app-foundation-generator/main/app-foundation-generator.md -o app-foundation-generator.md
+   ```
+2. **Open it in Claude Code and run the STEP 0 block.** Paste the
+   **STEP 0 — ENVIRONMENT PREFLIGHT & BOOTSTRAP** block (top of the file) into
+   Claude. It auto-installs the design skills, fetches the iOS run script, and
+   tells you exactly what (if anything) else to do.
+3. **Add your own Apify token (the one manual step).** Apify powers the live
+   competitor research, and **each person needs their own** — tokens are
+   personal and must not be shared.
+   - Make a free account and copy your token:
+     <https://console.apify.com/account/integrations>
+   - Give it to the bootstrap when it asks, or run:
+     ```bash
+     claude mcp add apify --scope user --transport http "https://mcp.apify.com?token=YOUR_APIFY_TOKEN"
+     ```
+   - **No Apify? Still works.** The generator falls back to WebSearch and labels
+     the competitor benchmark as ASSUMED instead of failing.
+4. **(iOS only)** Install Xcode from the App Store, then let the bootstrap run
+   `brew install xcbeautify xcode-build-server`.
+5. **Run it.** Put your idea in the `APP IDEA` block, hand the file to Claude,
+   and it produces your build prompt.
+
+That's it — paste STEP 0, drop in one token, and you're fully set up.
+
+---
+
 ## Dependencies (the preflight sets these up)
 
 | Dependency | Why | Required? |
